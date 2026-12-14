@@ -28,7 +28,7 @@ jobs:
         docker build -t fmossi/docker-graphql:0.0.2 .   
     - name: Push Docker Image
       run: |
-        docker push -t fmossi/docker-graphql:0.0.2 . 
+        docker push fmossi/docker-graphql:0.0.2
           
     
     # - name: Build the Docker image
